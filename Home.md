@@ -1,6 +1,6 @@
 # PicoCSS Developing
 
-I put this list together, thanks to ClaudeAI and ChatGPT, with a list of available `role` values that we can use on our elements. I wanted to put this list somewhere that would be easy to find fro reference later as well.
+I put this list together, thanks to ClaudeAI and ChatGPT, with a list of available `role` values that we can use on our elements. I wanted to put this list somewhere that would be easy to find for reference as we expand on the capabilities.
 
 ## `[role="???"]`
 
@@ -77,3 +77,9 @@ I put this list together, thanks to ClaudeAI and ChatGPT, with a list of availab
 | `tooltip`       | Yes        | Provides additional descriptive information about an element.                             | `<span>`, `<div>`                            | All others                                             | A tooltip appearing when hovering over an icon or button.                 | Represents a popup providing additional information when hovering over an element.      |
 | `tree`          | Yes        | Represents a hierarchical structure.                                                      | `<ul>` or `<div>`                            | All others                                             | A file tree or directory structure in an explorer.                        | Represents a tree structure, like a file system.                                        |
 | `treeitem`      | Yes        | Matches items in a tree structure.                                                        | `<li>` inside a `<tree>`                     | All others                                             | A single item within a tree, such as a file or folder.                    | Represents a tree item in a tree structure.                                             |
+
+---
+
+This was put here for safe keeping for easy reference and for when a role value is questioned.
+
+There might be some missing, or some might have changed. If anyone finds any please let us know!
