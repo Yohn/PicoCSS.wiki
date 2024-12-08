@@ -77,6 +77,8 @@ I put this list together, thanks to ClaudeAI and ChatGPT, with a list of availab
 | `tooltip`       | Yes        | Provides additional descriptive information about an element.                             | `<span>`, `<div>`                            | All others                                             | A tooltip appearing when hovering over an icon or button.                 | Represents a popup providing additional information when hovering over an element.      |
 | `tree`          | Yes        | Represents a hierarchical structure.                                                      | `<ul>` or `<div>`                            | All others                                             | A file tree or directory structure in an explorer.                        | Represents a tree structure, like a file system.                                        |
 | `treeitem`      | Yes        | Matches items in a tree structure.                                                        | `<li>` inside a `<tree>`                     | All others                                             | A single item within a tree, such as a file or folder.                    | Represents a tree item in a tree structure.                                             |
+|  |
+| **Role** | **Usable** | **Element Notes** | **Allowed HTML5 Elements** | **Disallowed HTML5 Elements** | **Example of Use** | **Description** |
 
 ---
 
